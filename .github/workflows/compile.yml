@@ -1,6 +1,7 @@
 name: Compile .NET Core
 
 on:
+  workflow_dispatch:
   push:
     branches:
       - main
